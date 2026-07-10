@@ -1,0 +1,25 @@
+# Python Virtual Environments & Dependencies
+.venv/
+venv/
+env/
+ENV/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Local Databases & State Storage
+memory.db
+
+# Output Logs, Temp Files & Generated Graphs
+output.png
+*.log
+
+# Frontend Dependencies (Node.js)
+frontend/node_modules/
+frontend/dist/
+
+# Environment Variables & Secret API Keys (CRITICAL for LangChain/LLMs)
+.env
+.env.local
+*.pem
+*.key

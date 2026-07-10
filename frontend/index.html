@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>SHC AssistAI</title>
+  <link rel="stylesheet" href="styles.css">
+<script src="app.js"></script>
+
+</head>
+
+<body>
+  <!-- TOGGLE -->
+   
+ 
+   <div id="sidebarOverlay" class="sidebar-overlay"></div>
+<button id="toggleSidebar" class="sidebar-toggle">☰</button>
+<aside class="sidebar">
+  <div class="sidebar-header">
+    <div class="sidebar-brand">SHC Agentic Assistant</div>
+
+    <button class="new-chat-btn">
+      + New Chat
+    </button>
+  </div>
+
+  <div class="sidebar-divider"></div>
+
+  <div id="sessionList" class="chat-list">
+    <!-- sessions injected here -->
+  </div>
+</aside>
+
+
+  <!-- APP -->
+  <div class="app">
+    <main class="chat-area">
+
+      <div id="heroWrapper" class="hero">
+  <div class="hero-inner">
+    <h1 class="hero-title">SHC Agentic Assistant</h1>
+    <p class="hero-subtitle">Your personal AI workspace</p>
+  </div>
+</div>
+
+
+      <!-- CHAT -->
+      <div class="chat-center">
+        <div id="messages" class="chat-messages"></div>
+      </div>
+
+    </main>
+  </div>
+
+  <!-- COMPOSER -->
+  <div class="composer">
+    <div class="composer-inner">
+     <textarea id="msg" placeholder="Ask anything…" rows="1"></textarea>
+
+      <button id="sendBtn">➤</button>
+    </div>
+  </div>
+
+  <!-- AGENT -->
+  <div id="agentStatus" class="agent state-ready">
+    <span id="agentStateLabel">Ready</span>
+    <div class="agent-dots">
+      <span></span><span></span><span></span>
+    </div>
+  </div>
+  
+
+  <script src="app.js"></script>
+</body>
+</html>
