@@ -66,4 +66,3 @@ if __name__ == "__main__":
 
     for q in test_queries:
         run_pipeline(q)
-hi suhail
