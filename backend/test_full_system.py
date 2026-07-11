@@ -66,3 +66,8 @@ if __name__ == "__main__":
 
     for q in test_queries:
         run_pipeline(q)
+<<<<<<<<< Temporary merge branch 1
+hi this is suhail
+=========
+hi suhail
+>>>>>>>>> Temporary merge branch 2
